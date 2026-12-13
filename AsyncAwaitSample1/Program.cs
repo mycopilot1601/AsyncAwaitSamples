@@ -17,7 +17,9 @@
             Console.WriteLine("Using WhenAny execution completed!");
             await AsyncOperationsExecutor.ExecuteUsingCancellationToken();
             Console.WriteLine("Using CancellationToken execution completed!");
-               
+            await AsyncOperations.DemonstrateTaskRunVsTaskFactoryStartNew();
+            Console.WriteLine("Task.Run vs Task.Factory.StartNew demonstration completed!");
+
 
         }
     }
